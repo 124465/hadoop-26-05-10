@@ -40,7 +40,7 @@
   上面两个验证代码h
   dfs dfs -ls /shenhaiqiang/search_inverted_index
   hdfs dfs -ls /shenhaiqiang/search_doc_table
-  #search_query
+  # search_query
   这里是真正的查询程序
   在这里遇到的最大问题是使用utf-8导致输入的俄语变为乱码，进而完全不能执行搜索查询的任务 ———— 解决办法：通过echo "футбол чемпионат мира" > query.txt向query.txt文件里面输入，然后再search文件里面直接读取query.txt文件内容提供
   执行命令
